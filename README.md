@@ -1,4 +1,4 @@
-# Tahmid Rakib
+# Md Tahmid Ahmed Rakib
 
 Software engineer at Venturas, Tokyo. I work on backend systems — currently leading the migration of a reservation platform serving a million users from a Rails monolith to NestJS/TypeScript, dual-running both stacks against a shared database with zero downtime.
 
